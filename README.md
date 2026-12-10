@@ -1,11 +1,11 @@
 # 💫 About Me
-🔭 I’m currently working on **interactive web applications** and exploring **geospatial data visualization** (bridging my geology background with frontend development).
+🔭 I'm currently working on **interactive web applications** and exploring **geospatial data visualization** (bridging my geology background with frontend development).
 
-👯 I’m looking to collaborate on **open-source projects**, especially those involving **mapping, data dashboards, or Ed-Tech**.
+👯 I'm looking to collaborate on **open-source projects**, especially those involving **mapping, data dashboards, or Ed-Tech**.
 
-🤝 I’m looking for help with **advanced TypeScript patterns** and optimizing **React/Angular application performance**.
+🤝 I'm looking for help with **advanced TypeScript patterns** and optimizing **React/Angular application performance**.
 
-🌱 I’m currently learning **Next.js**, advanced **State Management**, and **GIS web libraries** (like Leaflet or Mapbox).
+🌱 I'm currently learning **Next.js**, advanced **State Management**, and **GIS web libraries** (like Leaflet or Mapbox).
 
 💬 Ask me about **Exploration Geology**, **Frontend Development** (React/Angular), and how to build **data-driven UIs**.
 
@@ -68,19 +68,16 @@
 </p>
 
 ---
+
 ## 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=MostafaElferawy&theme=dark&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Stats"/>
   <img src="https://streak-stats.demolab.com/?user=MostafaElferawy&theme=dark&hide_border=true" alt="GitHub Streak"/>
-  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=MostafaElferawy&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages"/>
 </p>
 
 ---
 
-## 🏆 GitHub Profile
+## 👁️ Profile Views
 <p align="center">
-  <img src="https://github-profile-trophy-git-fork-ryo-ma-master.vercel.app/?username=MostafaElferawy&theme=radical&no-frame=false&no-bg=true&margin-w=4" alt="GitHub Trophies"/>
-  <br/><br/>
   <a href="https://visitcount.itsvg.in">
     <img src="https://komarev.com/ghpvc/?username=MostafaElferawy&color=0077B5&style=flat-square" alt="Profile Views"/>
   </a>
